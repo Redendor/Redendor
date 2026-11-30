@@ -25,6 +25,22 @@ Hoje atuo com **mentalidade de produto e entrega ponta a ponta**: converso diret
 - 🎯 **Objetivo:** Desafios em empresas de tecnologia e fintechs onde engenharia sólida ande lado a lado com impacto direto no negócio.
 
 ---
+---
+
+### 🛠️ Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Backend** | Java (8–21) · Spring Boot · Hibernate · REST APIs · Apache Kafka · ETL Assíncrono · Integração SAP |
+| **Data** | PostgreSQL · SQL Server · MariaDB · Modelagem Relacional · Otimização de Queries |
+| **Frontend** | Angular · TypeScript · JavaScript · HTML5 · CSS3 |
+| **Mobile** | Android · Kotlin |
+| **Infra & Security** | Linux · Apache HTTP Server · Correção de Vulnerabilidades · Manutenção Preventiva |
+| **Practices** | Code Review · Engenharia Assistida por IA · Entrega Ponta a Ponta · Sistemas Auditáveis |
+
+---
+
+
 
 ### 🏆 Projetos & Impacto em Produção (WEG)
 
